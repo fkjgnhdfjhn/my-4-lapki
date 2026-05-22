@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4 лапы - Наши коты</title>
+    <link rel="stylesheet" href="css.css">
+    <link rel="icon" type="image/x-icon" href="#">
+    <script src="js.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href="main.html" class="logo-link">
+            <div class="logo">
+                <img src="лапа.png" alt="Логотип" class="logo-icon-img">
+                <span>4 лапы</span>
+            </div>
+        </a>
+        <nav>
+            <a href="cats.html" class="active">наши коты</a>
+            <a href="pr.html">правила</a>
+            <a href="sup.html">бронирование</a>
+			<a href="ad.html">наш адрес</a>
+        </nav>
+        <button class="menu-toggle" aria-label="Открыть меню">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <main>
+        <div class="cats-controls">
+            <button class="info-btn">Подробнее о котах вы сможете узнать лично</button>
+            <div class="search-breed-container">
+                <input type="text" id="breedSearchInput" class="breed-search-input" placeholder="поиск по породе...">
+                <button class="search-breed-btn">найти</button>
+            </div>
+        </div>
+
+        <div class="cats-grid" id="catsGrid">
+            <div class="cat-card" data-breed="шотландская">
+                <div class="cat-photo">
+                    <img src="кот1.JPG" alt="Тоня" class="cat-img">
+                </div>
+                <div class="cat-info">
+                    <p><strong>Имя:</strong> Тоня</p>
+                    <p><strong>Возраст:</strong> 3 года</p>
+                    <p><strong>Порода:</strong> шотландская</p>
+                </div>
+            </div>
+            <div class="cat-card" data-breed="сиамская">
+                <div class="cat-photo">
+                    <img src="сиам.JPG" alt="Люля" class="cat-img">
+                </div>
+                <div class="cat-info">
+                    <p><strong>Имя:</strong> Сима</p>
+                    <p><strong>Возраст:</strong> 2 года</p>
+                    <p><strong>Порода:</strong> сиамская</p>
+                </div>
+            </div>
+            <div class="cat-card" data-breed="рекс">
+                <div class="cat-photo">
+                    <img src="котэ.JPG" alt="Толя" class="cat-img">
+                </div>
+                <div class="cat-info">
+                    <p><strong>Имя:</strong> Толя</p>
+                    <p><strong>Возраст:</strong> 2 года</p>
+                    <p><strong>Порода:</strong> рекс</p>
+                </div>
+            </div>
+            <div class="cat-card" data-breed="мейн-кун">
+                <div class="cat-photo">
+                    <img src="кот4.JFIF" alt="Рокки" class="cat-img">
+                </div>
+                <div class="cat-info">
+                    <p><strong>Имя:</strong> Рокки</p>
+                    <p><strong>Возраст:</strong> 3 года</p>
+                    <p><strong>Порода:</strong> мейн-кун</p>
+                </div>
+            </div>
+            <div class="cat-card" data-breed="вислоухая">
+                <div class="cat-photo">
+                    <img src="вислоухая.JPG" alt="Люля" class="cat-img">
+                </div>
+                <div class="cat-info">
+                    <p><strong>Имя:</strong> Люля</p>
+                    <p><strong>Возраст:</strong> 2 года</p>
+                    <p><strong>Порода:</strong> вислоухая</p>
+                </div>
+            </div>
+            <div class="cat-card" data-breed="беспородная">
+                <div class="cat-photo">
+                    <img src="кч.JPG" alt="Кира" class="cat-img">
+                </div>
+                <div class="cat-info">
+                    <p><strong>Имя:</strong> Кира</p>
+                    <p><strong>Возраст:</strong> 2 года</p>
+                    <p><strong>Порода:</strong> беспородная</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <button class="contact-btn disabled-btn">СВЯЗАТЬСЯ С НАМИ</button>
+        <div class="socials">
+            <a href="https://t.me/+oO01QjIPExLE3OTJi" class="social-btn" target="_blank">наш Tg</a>
+            <a href="https://vk.com/id664570195" class="social-btn" target="_blank">наш ВК</a>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4 лапы - Бронирование и заявки</title>
+    <link rel="stylesheet" href="css.css">
+    <link rel="icon" type="image/x-icon" href="#">
+    <script src="js.js" defer></script>
+    <script src="sup.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href="main.html" class="logo-link">
+            <div class="logo">
+                <img src="лапа.png" alt="Логотип" class="logo-icon-img">
+                <span>4 лапы</span>
+            </div>
+        </a>
+        <nav>
+            <a href="cats.html">наши коты</a>
+            <a href="pr.html">правила</a>
+            <a href="sup.html" class="active">бронирование</a>
+			<a href="ad.html">наш адрес</a>
+        </nav>
+        <button class="menu-toggle" aria-label="Открыть меню">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <main class="booking-main">
+        <div class="method-badge">
+            <span>выберите способ заявки</span>
+        </div>
+
+        <div class="forms-container">
+            <div class="form-card">
+                <h2>бронь столика</h2>
+                <form action="https://formspree.io/f/xgoqkrnz" method="POST" id="tableBookingForm">
+                    <input type="text" name="name" placeholder="введите имя" id="bookingName" required>
+                    <input type="text" name="time" placeholder="введите время (ЧЧ:ММ)" id="bookingTime" required>
+                    <div class="error-message" id="timeError">Введите корректное время в формате ЧЧ:ММ (00:00 - 23:59)</div>
+                    <input type="tel" name="phone" placeholder="ваш номер телефона" id="bookingPhone" required>
+                    <div class="error-message" id="phoneError">Введите корректный номер телефона (10-15 цифр)</div>
+                    <input type="hidden" name="_subject" value="Новая бронь столика - 4 лапы">
+                    <button type="submit">отправить</button>
+                </form>
+            </div>
+
+            <div class="form-card">
+                <h2>заявка на приобретение кота</h2>
+                <form action="https://formspree.io/f/xgoqkrnz" method="POST" id="catRequestForm">
+                    <input type="text" name="name" placeholder="введите имя" id="requestName" required>
+                    <input type="email" name="email" placeholder="ваша почта" id="requestEmail" required>
+                    <div class="radio-group">
+                        <p>были коты раньше?</p>
+                        <label>
+                            <input type="radio" name="hadCats" value="да" checked> <span>да</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="hadCats" value="нет"> <span>нет</span>
+                        </label>
+                    </div>
+                    <input type="hidden" name="_subject" value="Новая заявка на кота - 4 лапы">
+                    <button type="submit">отправить</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="rules-checkbox-container">
+            <label class="rules-checkbox">
+                <input type="checkbox" id="rulesAgree">
+                <span class="checkmark"></span>
+                <span class="checkbox-text">я ознакомлен(а) с <a href="pr.html" target="_blank">правилами поведения</a> в анти-кафе</span>
+            </label>
+        </div>
+    </main>
+
+    <footer>
+        <button class="contact-btn disabled-btn">СВЯЗАТЬСЯ С НАМИ</button>
+        <div class="socials">
+            <a href="https://t.me/+oO01QjIPExLE3OTJi" class="social-btn" target="_blank">наш Tg</a>
+            <a href="#" class="social-btn" target="_blank">наш ВК</a>
+        </div>
+    </footer>
+</body>
+</html>
